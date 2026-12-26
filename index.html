@@ -190,6 +190,37 @@
             background: #D79643; 
         }
     </style>
+<style id="premium">
+body{letter-spacing:.005em;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-weight:600!important;letter-spacing:-.005em;text-wrap:balance}
+#home h1{font-size:clamp(2.8rem,8vw,6.75rem)!important;line-height:1.02!important}
+#home h1 svg,#home .animate-bounce,[class*="transparenttextures"]{display:none}
+.text-gold-gradient{background:none;color:#E8C087!important;-webkit-text-fill-color:currentColor}
+.page-section section{padding-top:7rem;padding-bottom:7rem}
+#home>section:first-child{padding:0}
+header{box-shadow:none!important;border-color:#d7964340!important}
+.nav-link{font-weight:600!important;letter-spacing:.2em!important;border-bottom:1px solid transparent}
+.nav-link.active{border-bottom:1px solid #D79643}
+.bg-gold-btn,#submit-btn,a[href="#contact"],a[href="#portfolio"],a[download]{border-radius:0!important;letter-spacing:.2em}
+.bg-gold-btn{background:#D79643!important;box-shadow:none!important;transform:none!important}
+.bg-gold-btn:hover{background:#E8C087!important}
+.glass-panel{background:transparent!important;border:0!important;border-top:1px solid #d7964380!important;border-bottom:1px solid #d7964333!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important}
+.glass-panel:hover{transform:none!important;border-top-color:#E8C087!important}
+.glass-panel .rounded-full{background:transparent!important;border:1px solid #d7964380;box-shadow:none;width:3.25rem;height:3.25rem;font-size:1.1rem}
+.glass-panel .rounded-full:is(:hover,*){color:#D79643!important}
+.glass-panel span.text-2xl{font-family:'Cormorant Garamond',serif!important;font-style:normal!important;letter-spacing:.08em}
+.shadow-2xl{box-shadow:0 30px 60px -30px #140502cc!important}
+.img-zoom-container,.group>.relative.overflow-hidden{outline:1px solid #d7964355;outline-offset:-14px}
+.img-zoom-container:hover img,.group:hover img{transform:scale(1.04)!important}
+input,select,textarea{border-width:0 0 1px!important;background:transparent!important;border-radius:0}
+select option{background:#361009}
+:focus-visible{outline:2px solid #E8C087;outline-offset:3px}
+.ivory{background:#FDF1E0!important;color:#26140F}
+.ivory :is(h2,h3,h4,p,span,strong,a){color:#26140F!important;-webkit-text-fill-color:currentColor}
+.ivory .text-gold-gradient,.ivory span[class*="D79643"]{color:#8a5718!important}
+@media(max-width:767px){.page-section section{padding-top:4.5rem;padding-bottom:4.5rem}#home>section:first-child{padding:0}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;transition:none!important}}
+</style>
 </head>
 <body class="antialiased flex flex-col min-h-screen">
 
@@ -392,7 +423,7 @@
                 </div>
             </section>
 
-            <section class="py-24 bg-[#471a0f] relative">
+            <section class="ivory py-24 bg-[#471a0f] relative">
                 <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/dark-matter.webp')] opacity-30"></div>
                 <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-16 items-center relative z-10">
                     <div class="relative group">
@@ -719,7 +750,7 @@
         </div>
 
         <div id="about-us" class="page-section">
-            <section class="py-24 bg-[#471a0f]">
+            <section class="ivory py-24 bg-[#471a0f]">
                 <div class="max-w-4xl mx-auto px-4 text-center">
                     <span class="text-[#D79643] uppercase tracking-[0.2em] font-bold text-xs">Who We Are</span>
                     <h2 class="text-5xl font-bold text-white mt-4 mb-8">We are <span class="text-gold-gradient">Festonova India</span></h2>
